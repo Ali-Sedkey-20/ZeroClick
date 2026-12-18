@@ -1,0 +1,149 @@
+{
+  "tool": "ZeroClick",
+  "total_cases": 14,
+  "passed": 14,
+  "failed": 0,
+  "all_passed": true,
+  "cases": [
+    {
+      "tenant": "A",
+      "role": "student",
+      "user_id": 1,
+      "method": "GET",
+      "path": "/students/1",
+      "expected": 200,
+      "actual": 200,
+      "verdict": "PASS"
+    },
+    {
+      "tenant": "A",
+      "role": "student",
+      "user_id": 1,
+      "method": "GET",
+      "path": "/students/1/grades",
+      "expected": 200,
+      "actual": 200,
+      "verdict": "PASS"
+    },
+    {
+      "tenant": "A",
+      "role": "student",
+      "user_id": 1,
+      "method": "GET",
+      "path": "/students/2",
+      "expected": 403,
+      "actual": 403,
+      "verdict": "PASS"
+    },
+    {
+      "tenant": "A",
+      "role": "student",
+      "user_id": 1,
+      "method": "GET",
+      "path": "/students/2/grades",
+      "expected": 403,
+      "actual": 403,
+      "verdict": "PASS"
+    },
+    {
+      "tenant": "A",
+      "role": "student",
+      "user_id": 1,
+      "method": "GET",
+      "path": "/students/3",
+      "expected": 403,
+      "actual": 403,
+      "verdict": "PASS"
+    },
+    {
+      "tenant": "A",
+      "role": "staff",
+      "user_id": 101,
+      "method": "GET",
+      "path": "/students/2",
+      "expected": 200,
+      "actual": 200,
+      "verdict": "PASS"
+    },
+    {
+      "tenant": "A",
+      "role": "staff",
+      "user_id": 101,
+      "method": "GET",
+      "path": "/students/2/grades",
+      "expected": 200,
+      "actual": 200,
+      "verdict": "PASS"
+    },
+    {
+      "tenant": "A",
+      "role": "staff",
+      "user_id": 101,
+      "method": "GET",
+      "path": "/students/3",
+      "expected": 403,
+      "actual": 403,
+      "verdict": "PASS"
+    },
+    {
+      "tenant": "A",
+      "role": "admin",
+      "user_id": 900,
+      "method": "GET",
+      "path": "/students/2",
+      "expected": 200,
+      "actual": 200,
+      "verdict": "PASS"
+    },
+    {
+      "tenant": "A",
+      "role": "admin",
+      "user_id": 900,
+      "method": "GET",
+      "path": "/students/3",
+      "expected": 403,
+      "actual": 403,
+      "verdict": "PASS"
+    },
+    {
+      "tenant": "A",
+      "role": "admin",
+      "user_id": 900,
+      "method": "GET",
+      "path": "/students",
+      "expected": 200,
+      "actual": 200,
+      "verdict": "PASS"
+    },
+    {
+      "tenant": "A",
+      "role": "staff",
+      "user_id": 101,
+      "method": "GET",
+      "path": "/students",
+      "expected": 403,
+      "actual": 403,
+      "verdict": "PASS"
+    },
+    {
+      "tenant": "A",
+      "role": "student",
+      "user_id": 1,
+      "method": "GET",
+      "path": "/students",
+      "expected": 403,
+      "actual": 403,
+      "verdict": "PASS"
+    },
+    {
+      "tenant": "A",
+      "role": "admin",
+      "user_id": 900,
+      "method": "GET",
+      "path": "/students/999",
+      "expected": 404,
+      "actual": 404,
+      "verdict": "PASS"
+    }
+  ]
+}
